@@ -2,745 +2,239 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proposta Comercial Preliminar — VISUALCAMPO × IOT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta VISUALCAMPO — Instituto de Olhos de Teresópolis</title>
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-  @page {
-    size: A4;
-    margin: 0;
+  :root{
+    --navy:#0C203B;
+    --gold:#B8892E;
+    --ink:#1E293B;
+    --muted:#64748B;
+    --line:#DDE3EC;
+    --soft:#F6F8FB;
   }
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;
+    color:var(--ink);background:#fff;line-height:1.6;font-size:16px;
+    -webkit-font-smoothing:antialiased;
   }
-  body {
-    font-family: 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
-    color: #1E293B;
-    background: #CBD5E1;
-    line-height: 1.5;
-    font-size: 9.4pt;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
+  .page{max-width:760px;margin:0 auto;padding:0 24px 56px}
+  a{color:var(--navy)}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* Cabeçalho */
+  header{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+    padding:28px 0 20px;border-bottom:3px solid var(--navy);position:relative;
   }
-  .sheet {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 12px auto;
-    background: #FFFFFF;
-    position: relative;
-    box-shadow: 0 14px 38px rgba(0,0,0,0.18);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  header::after{content:"";position:absolute;left:0;bottom:-3px;width:84px;height:3px;background:var(--gold)}
+  header img{height:54px;width:auto;display:block}
+  .meta{font-size:.82rem;color:var(--muted);text-align:right;line-height:1.5}
+
+  /* Título */
+  .title{padding:44px 0 8px}
+  h1{
+    font-family:'Montserrat',sans-serif;font-weight:700;color:var(--navy);
+    font-size:clamp(1.7rem,4.6vw,2.4rem);line-height:1.15;letter-spacing:-.01em;max-width:20ch;
+  }
+  .client{margin-top:14px;color:var(--muted)}
+  .client strong{color:var(--ink);font-weight:600}
+
+  /* Resumo: os 20% que decidem */
+  .summary{
+    margin:32px 0 8px;display:grid;grid-template-columns:repeat(4,1fr);
+    border:1px solid var(--line);border-top:3px solid var(--navy);background:var(--soft);
+  }
+  .summary div{padding:16px 16px 15px;border-left:1px solid var(--line)}
+  .summary div:first-child{border-left:0}
+  .summary span{display:block;font-size:.78rem;color:var(--muted);margin-bottom:4px}
+  .summary b{font-family:'Montserrat',sans-serif;font-size:1.02rem;color:var(--navy);line-height:1.3;display:block}
+
+  /* Seções */
+  section{padding-top:40px}
+  h2{
+    font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:700;color:var(--navy);
+    padding-bottom:8px;margin-bottom:14px;border-bottom:1px solid var(--line);
+  }
+  p{margin-bottom:10px;color:#334155}
+  p:last-child{margin-bottom:0}
+
+  dl.scope{display:grid;grid-template-columns:200px 1fr;gap:0;border-top:1px solid var(--line)}
+  dl.scope dt,dl.scope dd{padding:12px 0;border-bottom:1px solid var(--line)}
+  dl.scope dt{font-weight:600;color:var(--navy);padding-right:16px}
+  dl.scope dd{color:#334155;font-size:.97rem}
+
+  .rule{
+    margin-top:16px;padding:12px 16px;border-left:3px solid var(--gold);background:var(--soft);font-size:.97rem;color:#334155
   }
 
-  /* ===== HERO EXECUTIVO ===== */
-  .hero {
-    background: linear-gradient(135deg, #06101E 0%, #0C203B 58%, #122C50 100%);
-    color: #FFFFFF;
-    padding: 22px 28px 20px 28px;
-    position: relative;
-    overflow: hidden;
-    border-bottom: 4px solid #C89B3C;
+  /* Investimento */
+  .invest{border:1px solid var(--line);border-top:3px solid var(--gold)}
+  .invest .top{padding:20px 22px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;background:var(--soft)}
+  .invest .top span{color:var(--muted);font-size:.92rem}
+  .invest .top strong{font-family:'Montserrat',sans-serif;font-size:1.9rem;color:var(--navy);line-height:1}
+  .invest ul{list-style:none}
+  .invest li{display:flex;justify-content:space-between;gap:20px;padding:12px 22px;border-top:1px solid var(--line);font-size:.95rem}
+  .invest li span{color:var(--muted);flex:none}
+  .invest li b{font-weight:600;text-align:right}
+  .copy{
+    font:600 .78rem 'Inter',sans-serif;color:var(--navy);background:#fff;border:1px solid var(--navy);
+    padding:3px 10px;margin-left:8px;cursor:pointer;border-radius:3px;
   }
-  .hero::after {
-    content: "";
-    position: absolute;
-    right: -70px;
-    top: -70px;
-    width: 260px;
-    height: 260px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(200,155,60,0.20) 0%, rgba(200,155,60,0) 70%);
-    pointer-events: none;
-  }
-  .hero-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid rgba(255,255,255,0.14);
-    padding-bottom: 14px;
-    margin-bottom: 18px;
-    gap: 16px;
-    position: relative;
-    z-index: 2;
-  }
+  .copy:hover{background:var(--navy);color:#fff}
+  .small{font-size:.9rem;color:var(--muted);margin-top:12px}
 
-  /* Placa exclusiva com a LOGO ORIGINAL visualcampo.jpg */
-  .logo-plate {
-    background: #FFFFFF;
-    padding: 3px 12px;
-    border-radius: 4px;
-    border-left: 4px solid #C89B3C;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    height: 54px;
-    min-width: 190px;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.32);
-  }
-  .logo-img {
-    height: 72px;
-    width: auto;
-    max-width: 230px;
-    object-fit: contain;
-    display: block;
-    mix-blend-mode: multiply;
-    transform: scale(1.12);
-    transform-origin: center;
-  }
+  /* Compromissos */
+  .commit{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .commit h3{font-family:'Montserrat',sans-serif;font-size:.95rem;color:var(--navy);margin-bottom:4px}
+  .commit p{font-size:.93rem;color:var(--muted)}
 
-  .doc-tag {
-    font-size: 7.3pt;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    font-weight: 700;
-    color: #E2E8F0;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(200,155,60,0.50);
-    padding: 6px 13px;
-    border-radius: 2px;
-    white-space: nowrap;
+  /* Assinatura */
+  .sign{
+    margin-top:44px;padding-top:22px;border-top:3px solid var(--navy);
+    display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;
   }
-  .hero-kicker {
-    font-size: 7.6pt;
-    text-transform: uppercase;
-    letter-spacing: 2.5px;
-    color: #C89B3C;
-    font-weight: 700;
-    margin-bottom: 5px;
-    position: relative;
-    z-index: 2;
+  .sign::before{content:"";position:absolute;left:0;top:-3px;width:84px;height:3px;background:var(--gold)}
+  .sign strong{font-family:'Montserrat',sans-serif;font-size:1.05rem;color:var(--navy);display:block}
+  .sign small{color:var(--muted);font-size:.88rem}
+  .contact{font-size:.93rem;line-height:1.8;text-align:right}
+  .contact a{text-decoration:none;font-weight:600;border-bottom:1px dotted var(--gold)}
+  .contact a:hover{border-bottom-style:solid}
+  .wa{
+    display:inline-block;margin-top:14px;background:var(--navy);color:#fff;text-decoration:none;
+    font-weight:600;font-size:.95rem;padding:12px 22px;border-radius:3px;
   }
-  .hero h1 {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 19.5pt;
-    font-weight: 800;
-    line-height: 1.18;
-    color: #FFFFFF;
-    max-width: 92%;
-    margin-bottom: 7px;
-    position: relative;
-    z-index: 2;
-  }
-  .hero-subtitle {
-    font-size: 9.4pt;
-    color: #CBD5E1;
-    font-weight: 400;
-    max-width: 90%;
-    position: relative;
-    z-index: 2;
-  }
+  .wa:hover{background:#13315A}
 
-  /* ===== METADADOS ===== */
-  .meta-strip {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    background: #F8FAFC;
-    border-bottom: 1px solid #CBD5E1;
-    padding: 11px 28px;
-    gap: 9px 16px;
-  }
-  .meta-cell {
-    font-size: 8.3pt;
-    line-height: 1.32;
-  }
-  .meta-label {
-    display: block;
-    font-size: 6.6pt;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-    color: #64748B;
-    font-weight: 700;
-    margin-bottom: 2px;
-  }
-  .meta-value {
-    color: #0F172A;
-    font-weight: 600;
-  }
+  footer{margin-top:36px;font-size:.78rem;color:var(--muted);text-align:center}
 
-  /* ===== BARRA DE INDICADORES ===== */
-  .kpi-bar {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    background: #0C203B;
-    color: #FFFFFF;
-    padding: 11px 28px;
-    gap: 12px;
-    border-bottom: 2px solid #C89B3C;
+  @media (max-width:640px){
+    .summary{grid-template-columns:1fr 1fr}
+    .summary div:nth-child(3){border-left:0}
+    .summary div:nth-child(n+3){border-top:1px solid var(--line)}
+    dl.scope{grid-template-columns:1fr}
+    dl.scope dt{border-bottom:0;padding-bottom:0}
+    dl.scope dd{padding-top:2px}
+    .commit{grid-template-columns:1fr}
+    .meta,.contact{text-align:left}
+    .invest li{flex-direction:column;gap:2px}
+    .invest li b{text-align:left}
   }
-  .kpi-item {
-    border-left: 2px solid #C89B3C;
-    padding-left: 10px;
-  }
-  .kpi-title {
-    font-size: 6.5pt;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-    color: #94A3B8;
-    font-weight: 600;
-    margin-bottom: 2px;
-  }
-  .kpi-val {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 10.2pt;
-    font-weight: 700;
-    color: #FFFFFF;
-  }
-  .kpi-val.gold {
-    color: #E5C068;
-  }
-
-  /* ===== CORPO ===== */
-  .content {
-    padding: 18px 28px 22px 28px;
-    flex: 1;
-  }
-  .section {
-    margin-bottom: 14px;
-    page-break-inside: avoid;
-  }
-  .section-header {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin-bottom: 7px;
-    border-bottom: 1.5px solid #E2E8F0;
-    padding-bottom: 3px;
-  }
-  .section-num {
-    background: #0C203B;
-    color: #C89B3C;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    font-size: 8pt;
-    padding: 2px 7px;
-    border-radius: 2px;
-    letter-spacing: 0.5px;
-  }
-  .section-title {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 10.1pt;
-    font-weight: 700;
-    color: #0C203B;
-    text-transform: uppercase;
-    letter-spacing: 0.7px;
-  }
-  p {
-    margin-bottom: 5px;
-    text-align: justify;
-    color: #334155;
-  }
-  .lead {
-    font-size: 9.6pt;
-    color: #0F172A;
-  }
-
-  /* ===== CARDS DE DIAGNÓSTICO ===== */
-  .asset-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px 12px;
-    margin: 6px 0 8px 0;
-  }
-  .asset-card {
-    background: #F8FAFC;
-    border-left: 3px solid #0C203B;
-    padding: 5.5px 10px;
-    font-size: 8.5pt;
-    line-height: 1.38;
-    color: #334155;
-    page-break-inside: avoid;
-  }
-  .asset-card strong {
-    color: #0C203B;
-    display: block;
-    font-size: 8.2pt;
-    margin-bottom: 1px;
-  }
-
-  /* ===== TABELA CORPORATIVA ===== */
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 6px 0 8px 0;
-    font-size: 8.6pt;
-    page-break-inside: avoid;
-  }
-  th {
-    background: #0C203B;
-    color: #FFFFFF;
-    text-align: left;
-    padding: 6.5px 10px;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 700;
-    font-size: 7.7pt;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    border-bottom: 2px solid #C89B3C;
-  }
-  td {
-    border: 1px solid #CBD5E1;
-    padding: 6.5px 10px;
-    vertical-align: top;
-    color: #334155;
-  }
-  td:first-child {
-    background: #F1F5F9;
-    color: #0C203B;
-    font-weight: 700;
-    width: 27%;
-  }
-  tr:nth-child(even) td:last-child {
-    background: #FAFBFD;
-  }
-
-  /* ===== CALLOUTS ===== */
-  .callout {
-    background: #F8FAFC;
-    border: 1px solid #CBD5E1;
-    border-left: 4px solid #C89B3C;
-    padding: 9px 13px;
-    margin: 7px 0;
-    page-break-inside: avoid;
-  }
-  .callout-navy {
-    background: #F1F5F9;
-    border: 1px solid #CBD5E1;
-    border-left: 4px solid #0C203B;
-    padding: 9px 13px;
-    margin: 7px 0;
-    page-break-inside: avoid;
-  }
-  .callout-title {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 8.4pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: #0C203B;
-    margin-bottom: 3px;
-  }
-  .gold-text {
-    color: #9A7220;
-    font-weight: 800;
-  }
-
-  /* ===== GOVERNANÇA ===== */
-  .gov-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 7px 12px;
-    margin-top: 6px;
-  }
-  .gov-box {
-    background: #F8FAFC;
-    border-top: 2px solid #0C203B;
-    padding: 6.5px 10px;
-    font-size: 8.4pt;
-    page-break-inside: avoid;
-  }
-  .gov-box strong {
-    color: #0C203B;
-    display: block;
-    margin-bottom: 2px;
-  }
-
-  /* ===== PILARES ===== */
-  .pillars {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    margin: 7px 0;
-    page-break-inside: avoid;
-  }
-  .pillar {
-    background: #0C203B;
-    color: #E2E8F0;
-    padding: 9px 11px;
-    border-top: 3px solid #C89B3C;
-  }
-  .pillar-num {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 7pt;
-    font-weight: 800;
-    color: #C89B3C;
-    letter-spacing: 1.2px;
-    margin-bottom: 2px;
-  }
-  .pillar-title {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 8.5pt;
-    font-weight: 700;
-    color: #FFFFFF;
-    margin-bottom: 3px;
-  }
-  .pillar-text {
-    font-size: 7.9pt;
-    line-height: 1.38;
-    color: #CBD5E1;
-  }
-
-  /* ===== ASSINATURA E LINKS CLICÁVEIS ===== */
-  .closing-box {
-    margin-top: 12px;
-    padding: 12px 15px;
-    background: #F8FAFC;
-    border: 1px solid #CBD5E1;
-    border-top: 3px solid #C89B3C;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    page-break-inside: avoid;
-  }
-  .signer-name {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 10.2pt;
-    font-weight: 800;
-    color: #0C203B;
-  }
-  .signer-role {
-    font-size: 8pt;
-    color: #64748B;
-    margin-top: 1px;
-  }
-  .contact-list {
-    text-align: right;
-    font-size: 8.1pt;
-    line-height: 1.52;
-    color: #334155;
-  }
-  .contact-list strong {
-    color: #0C203B;
-  }
-  .contact-list a {
-    color: #0C203B;
-    text-decoration: none;
-    border-bottom: 1px dotted #C89B3C;
-    font-weight: 600;
-  }
-  .contact-list a:hover {
-    color: #9A7220;
-    border-bottom: 1px solid #9A7220;
-  }
-
-  /* ===== RODAPÉ ===== */
-  .doc-footer {
-    padding: 9px 28px 12px 28px;
-    border-top: 1px solid #E2E8F0;
-    display: flex;
-    justify-content: space-between;
-    font-size: 6.9pt;
-    color: #94A3B8;
-    text-transform: uppercase;
-    letter-spacing: 0.9px;
-    background: #FFFFFF;
-  }
-
-  @media print {
-    body { background: #FFFFFF; }
-    .sheet {
-      box-shadow: none;
-      width: 100%;
-      min-height: 297mm;
-      margin: 0;
-    }
+  @media print{
+    .wa,.copy{display:none}
+    .page{padding-bottom:0}
+    .summary,.rule,.invest .top{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    section{break-inside:avoid}
   }
 </style>
 </head>
 <body>
-<div class="sheet">
+<div class="page">
 
-  <!-- ===== HERO EXECUTIVO ===== -->
-  <header class="hero">
-    <div class="hero-top">
-
-      <!-- APENAS A LOGO ORIGINAL VISUALCAMPO.JPG -->
-      <div class="logo-plate">
-        <img
-          id="brand-logo"
-          src="visualcampo.jpg"
-          alt="VISUALCAMPO"
-          class="logo-img"
-          onerror="
-            if(!this.dataset.tried){
-              this.dataset.tried='1';
-              this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/main/visualcampo.jpg';
-            } else if(this.dataset.tried==='1'){
-              this.dataset.tried='2';
-              this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/master/visualcampo.jpg';
-            } else if(this.dataset.tried==='2'){
-              this.dataset.tried='3';
-              this.src='https://visualcampo.github.io/proposta-iot-visualcampo/visualcampo.jpg';
-            }
-          "
-        >
-      </div>
-
-      <div class="doc-tag">Proposta Preliminar • Confidencial</div>
-    </div>
-
-    <div class="hero-kicker">Planejamento Técnico e Comercial</div>
-    <h1>Proposta Comercial Preliminar de Manutenção e Reparos</h1>
-    <div class="hero-subtitle">Manutenção corretiva, preventiva, estética e revitalização para equipamentos oftalmológicos e de suporte clínico</div>
+  <header>
+    <img src="visualcampo.jpg" alt="VISUALCAMPO — Treinamento e Serviços"
+      onerror="
+        if(!this.dataset.t){this.dataset.t='1';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/main/visualcampo.jpg';}
+        else if(this.dataset.t==='1'){this.dataset.t='2';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/master/visualcampo.jpg';}
+        else if(this.dataset.t==='2'){this.dataset.t='3';this.src='https://visualcampo.github.io/proposta-iot-visualcampo/visualcampo.jpg';}">
+    <div class="meta">Proposta preliminar e confidencial<br>14 de dezembro de 2026</div>
   </header>
 
-  <!-- ===== METADADOS ===== -->
-  <section class="meta-strip">
-    <div class="meta-cell">
-      <span class="meta-label">Cliente</span>
-      <span class="meta-value">Instituto de Olhos de Teresópolis — IOT</span>
+  <div class="title">
+    <h1>Manutenção, reparos e revitalização de equipamentos</h1>
+    <p class="client"><strong>Instituto de Olhos de Teresópolis</strong> · A/C Sra. Daniela, responsável administrativa</p>
+  </div>
+
+  <div class="summary" role="list">
+    <div role="listitem"><span>Início</span><b>4 de janeiro</b></div>
+    <div role="listitem"><span>Aporte inicial</span><b>R$ 8.000,00</b></div>
+    <div role="listitem"><span>Frentes</span><b>4 integradas</b></div>
+    <div role="listitem"><span>Valor final</span><b>Definido após diagnóstico</b></div>
+  </div>
+
+  <section>
+    <h2>O que faremos</h2>
+    <p>Com base nas fotos enviadas, o conjunto inclui microscópios, painéis de comando, lâmpadas de fenda, cadeiras, pedais, fontes e nobreak. Cada equipamento será avaliado no local, e o trabalho começa pelo que mais pesa no atendimento clínico.</p>
+    <dl class="scope">
+      <dt>Elétrica e eletrônica</dt>
+      <dd>Cabeamento, fontes, nobreak, aterramento, painéis de comando (ex.: Sensing ER-01A), pedais, chaves e iluminação.</dd>
+      <dt>Mecânica, elevadores e cadeiras</dt>
+      <dd>Colunas de elevação, bases móveis, cadeiras oftalmológicas, banquetas, rodízios e braços articulados.</dd>
+      <dt>Óptica, telas e iluminação</dt>
+      <dd>Lâmpadas de fenda, refletores, telas e visores, foco e zoom, e cuidados em microscópios.</dd>
+      <dt>Estética e acabamento</dt>
+      <dd>Pintura, retoques, revitalização de bases e caixas de comando, limpeza técnica e proteção contra desgaste.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Como o valor é definido</h2>
+    <p>Só é possível prever todas as intervenções após a abertura e o diagnóstico presencial. Por isso não há valor total fechado neste momento.</p>
+    <p class="rule"><b>Critério:</b> equipamentos de acesso mais difícil, mais complexos ou que exijam reparos profundos custam mais. Os de execução mais simples e ágil custam menos.</p>
+    <p class="small">O valor final será apresentado e validado em conjunto com a administração do IOT. Qualquer necessidade além do previsto será comunicada antes, com alternativas, prazos e impacto financeiro.</p>
+  </section>
+
+  <section id="investimento">
+    <h2>Investimento inicial</h2>
+    <div class="invest">
+      <div class="top"><span>Aporte de mobilização e primeiros lotes</span><strong>R$ 8.000,00</strong></div>
+      <ul>
+        <li><span>Pagamento</span><b>PIX ou transferência bancária</b></li>
+        <li><span>Favorecido</span><b>Raíces Del Amor</b></li>
+        <li><span>CNPJ</span><b><span id="cnpj" style="color:inherit">58.821.379/0001-80</span><button class="copy" type="button" id="copy-cnpj">Copiar</button></b></li>
+      </ul>
     </div>
-    <div class="meta-cell">
-      <span class="meta-label">A/C</span>
-      <span class="meta-value">Sra. Daniela — Responsável Administrativa</span>
-    </div>
-    <div class="meta-cell">
-      <span class="meta-label">Prestador</span>
-      <span class="meta-value">VISUALCAMPO — Serviços de Engenharia Clínica Avançada</span>
-    </div>
-    <div class="meta-cell">
-      <span class="meta-label">Data de Emissão</span>
-      <span class="meta-value">14 de dezembro de 2026</span>
-    </div>
-    <div class="meta-cell">
-      <span class="meta-label">Início Previsto</span>
-      <span class="meta-value">04 de janeiro</span>
-    </div>
-    <div class="meta-cell">
-      <span class="meta-label">Caráter do Documento</span>
-      <span class="meta-value">Preliminar — sujeito à consolidação no local</span>
+    <p class="small">Cobre deslocamento, preparação do material técnico e os primeiros atendimentos. Os serviços executados são confrontados com este aporte. O favorecido é a entidade operacional vinculada à prestação dos serviços VISUALCAMPO.</p>
+  </section>
+
+  <section>
+    <h2>Nossos compromissos</h2>
+    <div class="commit">
+      <div><h3>Precisão técnica</h3><p>Observar cada equipamento por inteiro, sem pressa e sem suposições.</p></div>
+      <div><h3>Prudência</h3><p>Reconhecer os limites do diagnóstico visual e ajustar o percurso à realidade de cada máquina.</p></div>
+      <div><h3>Comunicação clara</h3><p>Ouvir o IOT, expor observações sem julgamentos e propor soluções que façam sentido.</p></div>
     </div>
   </section>
 
-  <!-- ===== KPI BAR ===== -->
-  <section class="kpi-bar">
-    <div class="kpi-item">
-      <div class="kpi-title">Início das Atividades</div>
-      <div class="kpi-val gold">04 de Janeiro</div>
-    </div>
-    <div class="kpi-item">
-      <div class="kpi-title">Aporte Inicial</div>
-      <div class="kpi-val">R$ 8.000,00</div>
-    </div>
-    <div class="kpi-item">
-      <div class="kpi-title">Frentes de Atuação</div>
-      <div class="kpi-val">04 Frentes Integradas</div>
-    </div>
-    <div class="kpi-item">
-      <div class="kpi-title">Critério de Escopo</div>
-      <div class="kpi-val">Valoração por Complexidade</div>
-    </div>
+  <section>
+    <h2>Próximo passo</h2>
+    <p>Uma reunião remota rápida para organizar o cronograma a partir de 4 de janeiro.</p>
+    <a class="wa" href="https://wa.me/5519999648833?text=Ol%C3%A1%2C%20Daniel!%20Li%20a%20proposta%20da%20VISUALCAMPO%20para%20o%20IOT%20e%20gostaria%20de%20agendar%20o%20alinhamento.">Agendar pelo WhatsApp</a>
   </section>
 
-  <!-- ===== CORPO ===== -->
-  <main class="content">
-
-    <!-- 01. APRESENTAÇÃO -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">01</span>
-        <h2 class="section-title">Apresentação e Propósito</h2>
-      </div>
-      <p class="lead">Prezada Daniela e equipe do Instituto de Olhos de Teresópolis,</p>
-      <p>Apresentamos esta proposta preliminar de manutenção, reparos e revitalização para os equipamentos do IOT.</p>
-      <p>Mais do que uma relação de custos fechados, este documento organiza os critérios técnicos e comerciais que orientarão os trabalhos a partir de <strong>04 de janeiro</strong>, preservando a flexibilidade necessária diante das particularidades de cada máquina.</p>
-    </section>
-
-    <!-- 02. OBSERVAÇÃO TÉCNICA -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Observação Técnica Inicial (Levantamento Visual)</h2>
-      </div>
-      <p>A partir do registro fotográfico disponibilizado, identificamos um conjunto heterogêneo de equipamentos oftalmológicos e de apoio:</p>
-
-      <div class="asset-grid">
-        <div class="asset-card">
-          <strong>Sistemas Ópticos e Iluminadores</strong>
-          Microscópios e braços articulados (ex.: conjunto Carl Zeiss / iluminador de fibra ótica).
-        </div>
-        <div class="asset-card">
-          <strong>Unidades de Comando Oftalmológico</strong>
-          Painel Sensing ER-01A (cadeira, encosto, braço, foco, projetor, carregador e volta a zero).
-        </div>
-        <div class="asset-card">
-          <strong>Acionamentos e Periféricos</strong>
-          Pedais de comando (FOCO / ZOOM), cabos de interligação e sinalizações luminosas.
-        </div>
-        <div class="asset-card">
-          <strong>Equipamentos de Exame e Iluminação</strong>
-          Lâmpadas de fenda, conjuntos refletores e fontes de luz.
-        </div>
-        <div class="asset-card">
-          <strong>Mobiliário Técnico e Movimentação</strong>
-          Cadeiras oftalmológicas, banquetas, bases móveis, rodízios e colunas de elevação.
-        </div>
-        <div class="asset-card">
-          <strong>Infraestrutura Elétrica de Suporte</strong>
-          Fontes, réguas de alimentação, nobreak/UPS e cabeamento junto a mesas e colunas.
-        </div>
-        <div class="asset-card" style="grid-column: span 2;">
-          <strong>Estruturas com Demanda Estética</strong>
-          Pintura, retoques, acabamento e proteção contra desgaste.
-        </div>
-      </div>
-
-      <p>Cada conjunto possui lógica própria de funcionamento, desgaste e acesso. Sob observação técnica criteriosa, o diagnóstico e a intervenção são dimensionados proporcionalmente à complexidade de cada sistema.</p>
-    </section>
-
-    <!-- 03. ESCOPO -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Escopo Previsto dos Serviços</h2>
-      </div>
-      <p>Os serviços abrangem frentes corretivas, preventivas e estéticas, podendo ser ampliados conforme a demanda identificada no local:</p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Frente de Atuação</th>
-            <th>Serviços Abrangidos</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Elétrica e Eletrônica</td>
-            <td>Inspeção de cabeamento, conectores, fontes, nobreak e aterramento; diagnóstico e reparo em painéis de comando (ex.: Sensing ER-01A); verificação de pedais, chaves, botões e sinalizações; revisão de circuitos de iluminação e acionamento.</td>
-          </tr>
-          <tr>
-            <td>Mecânica, Elevadores e Cadeiras</td>
-            <td>Manutenção em colunas de elevação e bases móveis; ajustes e reparos em cadeiras oftalmológicas e banquetas (articulações, estofados, travas e rodízios); revisão de braços articulados e sistemas de sustentação.</td>
-          </tr>
-          <tr>
-            <td>Óptica, Telas e Iluminação</td>
-            <td>Reparos em lâmpadas de fenda e conjuntos refletores; manutenção em telas/visores e sistemas de foco/zoom; cuidados estruturais em microscópios e equipamentos de exame.</td>
-          </tr>
-          <tr>
-            <td>Estética e Acabamento</td>
-            <td>Pintura e retoque de estruturas metálicas e plásticas; revitalização de bases, colunas e caixas de comando; limpeza técnica e conservação de superfícies.</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- 04. CRITÉRIOS DE VALORAÇÃO (TEXTO EXATO SOLICITADO) -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Critérios de Valoração e Referência Média</h2>
-      </div>
-      <p>Em razão da diversidade dos equipamentos e da impossibilidade de prever, antes da abertura e do diagnóstico presencial, todas as intervenções necessárias, não é possível estabelecer previsões fechadas de valor total neste momento.</p>
-
-      <div class="callout">
-        <div class="callout-title">Parâmetro de Orientação Administrativa</div>
-        <p style="margin-bottom:0;">• <strong>Critério de variação:</strong> equipamentos com maior dificuldade de acesso, complexidade técnica ou necessidade de reparos mais profundos apresentarão custo superior; equipamentos com maior facilidade e agilidade de execução apresentarão custo inferior.</p>
-      </div>
-
-      <p>O valor final do serviço será consolidado e apresentado oportunamente, à medida que análises e valores forem validados e detalhados em conjunto com a administração do IOT.</p>
-    </section>
-
-    <!-- 05. CRONOGRAMA E GOVERNANÇA -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Cronograma, Comunicação e Governança</h2>
-      </div>
-      <div class="gov-grid">
-        <div class="gov-box">
-          <strong>Início das Atividades</strong>
-          04 de janeiro.
-        </div>
-        <div class="gov-box">
-          <strong>Diagnóstico e Priorização</strong>
-          Os trabalhos serão organizados considerando a criticidade para o atendimento clínico, a segurança e a disponibilidade de cada equipamento.
-        </div>
-        <div class="gov-box">
-          <strong>Transparência e Ajustes</strong>
-          Qualquer necessidade que extrapole o previsto será comunicada previamente à Sra. Daniela, com clareza sobre alternativas, prazos e impactos financeiros.
-        </div>
-        <div class="gov-box">
-          <strong>Cuidado com o Ambiente</strong>
-          Zelaremos pela organização, higiene e mínima interrupção possível das atividades do Instituto.
-        </div>
-      </div>
-    </section>
-
-    <!-- 06. PROPOSTA DE VALOR INICIAL -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">06</span>
-        <h2 class="section-title">Proposta de Valor Inicial e Mobilização</h2>
-      </div>
-      <p>Para viabilizar o deslocamento, a preparação de material técnico e o início dos serviços iniciais e execuções diversas a partir de 04 de janeiro, propõe-se:</p>
-
-      <div class="callout-navy">
-        <div class="callout-title">Aporte Inicial de Mobilização e Primeiros Lotes</div>
-        <p style="margin-bottom:4px;">• <strong>Valor a depositar:</strong> <span class="gold-text">R$ 8.000,00</span> (oito mil reais), correspondente à preparação logística e aos primeiros lotes de atendimento.</p>
-        <p style="margin-bottom:4px;">• <strong>Forma de pagamento:</strong> PIX ou Transferência Bancária.</p>
-        <p style="margin-bottom:0;">• <strong>Favorecido:</strong> Raíces Del Amor — CNPJ: <strong>58.821.379/0001-80</strong> <em>(entidade operacional vinculada à prestação dos serviços VISUALCAMPO)</em>.</p>
-      </div>
-
-      <p>Os serviços executados serão confrontados com este aporte inicial, e o valor final do pacote será apresentado oportunamente conforme evolução do diagnóstico presencial.</p>
-    </section>
-
-    <!-- 07. CONSIDERAÇÕES FINAIS -->
-    <section class="section">
-      <div class="section-header">
-        <span class="section-num">07</span>
-        <h2 class="section-title">Considerações Finais e Compromissos</h2>
-      </div>
-      <p>Conduzimos este trabalho com três compromissos essenciais:</p>
-
-      <div class="pillars">
-        <div class="pillar">
-          <div class="pillar-num">PILAR 01</div>
-          <div class="pillar-title">Precisão Técnica</div>
-          <div class="pillar-text">Observar cada equipamento em sua integridade física e funcional, sem pressa e sem suposições apressadas.</div>
-        </div>
-        <div class="pillar">
-          <div class="pillar-num">PILAR 02</div>
-          <div class="pillar-title">Prudência e Humildade</div>
-          <div class="pillar-text">Reconhecer os limites do diagnóstico visual inicial e ajustar o percurso conforme a realidade de cada máquina, cuidando dos pequenos detalhes que sustentam o todo.</div>
-        </div>
-        <div class="pillar">
-          <div class="pillar-num">PILAR 03</div>
-          <div class="pillar-title">Comunicação Construtiva</div>
-          <div class="pillar-text">Ouvir as necessidades do IOT, expor observações sem julgamentos e construir soluções que façam sentido para a equipe e para os pacientes.</div>
-        </div>
-      </div>
-
-      <p>Colocamo-nos à disposição para uma reunião remota de alinhamento, a fim de organizar o cronograma a partir de 04 de janeiro.</p>
-    </section>
-
-    <!-- ASSINATURA E LINKS CLICÁVEIS NA MESMA PÁGINA -->
-    <div class="closing-box">
-      <div>
-        <div style="font-size: 8pt; color: #64748B; margin-bottom: 14px;">Atenciosamente,</div>
-        <div class="signer-name">Daniel Corrêa</div>
-        <div class="signer-role">VISUALCAMPO — Serviços de Engenharia Clínica Avançada</div>
-      </div>
-      <div class="contact-list">
-        <div><strong>WhatsApp:</strong> <a href="https://wa.me/5519999648833" target="_self">wa.me/5519999648833</a></div>
-        <div><strong>E-mail:</strong> <a href="mailto:visualcampo@outlook.com" target="_self">visualcampo@outlook.com</a></div>
-        <div><strong>Site:</strong> <a href="https://www.visualcampo.com.br" target="_self">www.visualcampo.com.br</a></div>
-      </div>
+  <div class="sign">
+    <div>
+      <small>Atenciosamente,</small>
+      <strong>Daniel Corrêa</strong>
+      <small>VISUALCAMPO — Serviços de Engenharia Clínica Avançada</small>
     </div>
+    <div class="contact">
+      <a href="https://wa.me/5519999648833">wa.me/5519999648833</a><br>
+      <a href="mailto:visualcampo@outlook.com">visualcampo@outlook.com</a><br>
+      <a href="https://www.visualcampo.com.br">www.visualcampo.com.br</a>
+    </div>
+  </div>
 
-  </main>
-
-  <!-- ===== RODAPÉ ===== -->
-  <footer class="doc-footer">
-    <span>Documento preliminar de orientação técnica e comercial</span>
-    <span>VISUALCAMPO • Confidencialidade garantida ao IOT</span>
-  </footer>
-
+  <footer>Documento preliminar de orientação técnica e comercial · Confidencialidade garantida ao IOT</footer>
 </div>
+
+<script>
+(function(){
+  var b=document.getElementById('copy-cnpj');
+  b.addEventListener('click',function(){
+    var t=document.getElementById('cnpj').textContent.trim();
+    var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1800)};
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){b.textContent='Copie manualmente'})}
+      else{b.textContent='Copie manualmente'}
+    }catch(e){b.textContent='Copie manualmente'}
+  });
+})();
+</script>
 </body>
 </html>
