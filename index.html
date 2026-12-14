@@ -35,11 +35,11 @@
     box-shadow: 0 10px 30px rgba(0,0,0,0.12);
   }
 
-  /* ===== HERO / CAPA EXECUTIVA (ESTILO PARETO) ===== */
+  /* ===== HERO / CAPA EXECUTIVA ===== */
   .hero {
     background: linear-gradient(135deg, #071324 0%, #0D213D 60%, #122B4E 100%);
     color: #FFFFFF;
-    padding: 26px 28px 24px 28px;
+    padding: 24px 28px 22px 28px;
     position: relative;
     overflow: hidden;
     border-bottom: 4px solid #C89B3C;
@@ -60,42 +60,58 @@
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid rgba(255,255,255,0.14);
-    padding-bottom: 12px;
-    margin-bottom: 22px;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+    gap: 16px;
   }
-  .brand {
-    display: flex;
+
+  /* Placa do Logo VISUALCAMPO */
+  .logo-plate {
+    background: #FFFFFF;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border-left: 4px solid #C89B3C;
+    display: inline-flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.28);
   }
-  .brand-mark {
-    width: 36px;
-    height: 36px;
-    border: 2px solid #C89B3C;
-    display: flex;
+  .logo-img {
+    max-height: 46px;
+    width: auto;
+    display: block;
+  }
+  .logo-fallback {
+    display: none;
     align-items: center;
-    justify-content: center;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    font-size: 14pt;
-    color: #C89B3C;
-    letter-spacing: -1px;
+    gap: 10px;
   }
-  .brand-text-title {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12.5pt;
-    font-weight: 800;
-    letter-spacing: 1.8px;
-    color: #FFFFFF;
-    line-height: 1.1;
+  .logo-divider {
+    width: 1px;
+    height: 34px;
+    background: #CBD5E1;
   }
-  .brand-text-sub {
-    font-size: 7.2pt;
+  .logo-tagline {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+  .logo-tagline-main {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8.2pt;
+    font-weight: 800;
+    color: #0D213D;
+    letter-spacing: 0.9px;
     text-transform: uppercase;
-    letter-spacing: 1.8px;
-    color: #C89B3C;
-    font-weight: 600;
   }
+  .logo-tagline-sub {
+    font-size: 7.2pt;
+    font-weight: 700;
+    color: #9A7220;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+  }
+
   .doc-tag {
     font-size: 7.4pt;
     text-transform: uppercase;
@@ -106,6 +122,7 @@
     border: 1px solid rgba(200,155,60,0.45);
     padding: 5px 12px;
     border-radius: 2px;
+    white-space: nowrap;
   }
   .hero-kicker {
     font-size: 7.8pt;
@@ -131,7 +148,7 @@
     max-width: 88%;
   }
 
-  /* ===== METADADOS EM GRID EXECUTIVO ===== */
+  /* ===== METADADOS ===== */
   .meta-strip {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -158,7 +175,7 @@
     font-weight: 600;
   }
 
-  /* ===== KPI BAR (ESTILO CONSULTORIA PARETO) ===== */
+  /* ===== KPI BAR ===== */
   .kpi-bar {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -190,7 +207,7 @@
     color: #E5C068;
   }
 
-  /* ===== CORPO DO DOCUMENTO ===== */
+  /* ===== CORPO ===== */
   .content {
     padding: 20px 28px 26px 28px;
   }
@@ -234,7 +251,7 @@
     color: #0F172A;
   }
 
-  /* ===== LISTAS E CARDS DE DIAGNÓSTICO ===== */
+  /* ===== CARDS DE DIAGNÓSTICO ===== */
   .asset-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -257,7 +274,7 @@
     margin-bottom: 1px;
   }
 
-  /* ===== TABELA CORPORATIVA ===== */
+  /* ===== TABELA ===== */
   table {
     width: 100%;
     border-collapse: collapse;
@@ -293,7 +310,7 @@
     background: #FAFBFD;
   }
 
-  /* ===== CALLOUTS EXECUTIVOS ===== */
+  /* ===== CALLOUTS ===== */
   .callout {
     background: #F8FAFC;
     border: 1px solid #CBD5E1;
@@ -324,7 +341,7 @@
     font-weight: 800;
   }
 
-  /* ===== GOVERNANÇA EM 4 COLUNAS ===== */
+  /* ===== GOVERNANÇA ===== */
   .gov-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -344,7 +361,7 @@
     margin-bottom: 2px;
   }
 
-  /* ===== COMPROMISSOS ===== */
+  /* ===== PILARES ===== */
   .pillars {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -435,17 +452,9 @@
   }
 
   @media print {
-    body {
-      background: #FFFFFF;
-    }
-    .sheet {
-      box-shadow: none;
-      width: 100%;
-      margin: 0;
-    }
-    .hero {
-      padding: 20px 22px 18px 22px;
-    }
+    body { background: #FFFFFF; }
+    .sheet { box-shadow: none; width: 100%; margin: 0; }
+    .hero { padding: 20px 22px 18px 22px; }
     .meta-strip, .kpi-bar, .content {
       padding-left: 22px;
       padding-right: 22px;
@@ -456,16 +465,64 @@
 <body>
 <div class="sheet">
 
-  <!-- ===== HERO EXECUTIVO ===== -->
+  <!-- ===== HERO EXECUTIVO COM LOGO OFICIAL VISUALCAMPO ===== -->
   <header class="hero">
     <div class="hero-top">
-      <div class="brand">
-        <div class="brand-mark">V</div>
-        <div>
-          <div class="brand-text-title">VISUALCAMPO</div>
-          <div class="brand-text-sub">Engenharia Clínica Avançada</div>
+      <div class="logo-plate">
+        <!-- Carrega a imagem oficial salva como logo-visualcampo.png na mesma pasta -->
+        <img
+          src="logo-visualcampo.png"
+          alt="VISUALCAMPO — Serviços de Engenharia Clínica Avançada"
+          class="logo-img"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='inline-flex';"
+        >
+
+        <!-- Fallback vetorial fiel ao logo enviado, caso a imagem ainda não esteja na pasta -->
+        <div id="logo-fallback" class="logo-fallback">
+          <svg width="52" height="36" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="wingLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4B5563"/>
+                <stop offset="55%" stop-color="#1F2937"/>
+                <stop offset="100%" stop-color="#0F172A"/>
+              </linearGradient>
+              <linearGradient id="wingRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#374151"/>
+                <stop offset="60%" stop-color="#111827"/>
+                <stop offset="100%" stop-color="#030712"/>
+              </linearGradient>
+              <linearGradient id="innerSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F8FAFC"/>
+                <stop offset="50%" stop-color="#CBD5E1"/>
+                <stop offset="100%" stop-color="#94A3B8"/>
+              </linearGradient>
+            </defs>
+            <!-- Asa externa esquerda -->
+            <polygon points="2,2 34,42 29,22" fill="url(#wingLeft)"/>
+            <!-- Asa externa direita -->
+            <polygon points="62,2 30,42 35,22" fill="url(#wingRight)"/>
+            <!-- Faceta interna metálica esquerda -->
+            <polygon points="2,2 29,22 30,42 24,27" fill="url(#innerSilver)"/>
+            <!-- Faceta interna metálica direita -->
+            <polygon points="62,2 35,22 30,42 36,27" fill="url(#innerSilver)"/>
+            <!-- Núcleo central -->
+            <polygon points="29,22 35,22 30,42" fill="#64748B"/>
+          </svg>
+          <div class="logo-divider"></div>
+          <div class="logo-tagline">
+            <span class="logo-tagline-main">VISUALCAMPO</span>
+            <span class="logo-tagline-sub">SERVIÇOS DE ENGENHARIA CLÍNICA AVANÇADA</span>
+          </div>
+        </div>
+
+        <!-- Caso a imagem seja carregada, mantém a indicação textual ao lado -->
+        <div class="logo-divider"></div>
+        <div class="logo-tagline">
+          <span class="logo-tagline-main">VISUALCAMPO</span>
+          <span class="logo-tagline-sub">SERVIÇOS DE ENGENHARIA CLÍNICA AVANÇADA</span>
         </div>
       </div>
+
       <div class="doc-tag">Proposta Preliminar • Confidencial</div>
     </div>
 
@@ -486,7 +543,7 @@
     </div>
     <div class="meta-cell">
       <span class="meta-label">Prestador</span>
-      <span class="meta-value">VISUALCAMPO — Engenharia Clínica Avançada</span>
+      <span class="meta-value">VISUALCAMPO — Serviços de Engenharia Clínica Avançada</span>
     </div>
     <div class="meta-cell">
       <span class="meta-label">Data de Emissão</span>
@@ -502,7 +559,7 @@
     </div>
   </section>
 
-  <!-- ===== BARRA DE INDICADORES (KPI) ===== -->
+  <!-- ===== BARRA DE INDICADORES ===== -->
   <section class="kpi-bar">
     <div class="kpi-item">
       <div class="kpi-title">Início das Atividades</div>
@@ -525,7 +582,7 @@
   <!-- ===== CORPO ===== -->
   <main class="content">
 
-    <!-- 1. APRESENTAÇÃO -->
+    <!-- 01. APRESENTAÇÃO (SEM A FRASE REMOVIDA) -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">01</span>
@@ -536,7 +593,7 @@
       <p>Mais do que uma relação de custos fechados, este documento organiza os critérios técnicos e comerciais que orientarão os trabalhos a partir de <strong>04 de janeiro</strong>, preservando a flexibilidade necessária diante das particularidades de cada máquina.</p>
     </section>
 
-    <!-- 2. OBSERVAÇÃO TÉCNICA -->
+    <!-- 02. OBSERVAÇÃO TÉCNICA -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">02</span>
@@ -578,7 +635,7 @@
       <p>Cada conjunto possui lógica própria de funcionamento, desgaste e acesso. Sob observação técnica criteriosa, o diagnóstico e a intervenção são dimensionados proporcionalmente à complexidade de cada sistema.</p>
     </section>
 
-    <!-- 3. ESCOPO -->
+    <!-- 03. ESCOPO -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">03</span>
@@ -614,7 +671,7 @@
       </table>
     </section>
 
-    <!-- 4. CRITÉRIOS DE VALORAÇÃO (MANTIDO CONFORME SOLICITADO) -->
+    <!-- 04. CRITÉRIOS DE VALORAÇÃO (EXATAMENTE COMO SOLICITADO) -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">04</span>
@@ -630,7 +687,7 @@
       <p>O valor final do serviço será consolidado e apresentado oportunamente, à medida que análises e valores forem validados e detalhados em conjunto com a administração do IOT.</p>
     </section>
 
-    <!-- 5. CRONOGRAMA E GOVERNANÇA -->
+    <!-- 05. CRONOGRAMA E GOVERNANÇA -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">05</span>
@@ -656,7 +713,7 @@
       </div>
     </section>
 
-    <!-- 6. PROPOSTA DE VALOR INICIAL -->
+    <!-- 06. PROPOSTA DE VALOR INICIAL -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">06</span>
@@ -674,7 +731,7 @@
       <p>Os serviços executados serão confrontados com este aporte inicial, e o valor final do pacote será apresentado oportunamente conforme evolução do diagnóstico presencial.</p>
     </section>
 
-    <!-- 7. CONSIDERAÇÕES FINAIS -->
+    <!-- 07. CONSIDERAÇÕES FINAIS -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">07</span>
