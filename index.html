@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Proposta Comercial Preliminar — VISUALCAMPO × IOT</title>
+<style>
+  @page {
+    size: A4;
+    margin: 14mm 15mm 16mm 15mm;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    color: #1f2933;
+    background: #ffffff;
+    line-height: 1.55;
+    font-size: 10.2pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page-container {
+    max-width: 210mm;
+    margin: 0 auto;
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #1B365D;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+  }
+  .brand-title {
+    font-size: 13pt;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    color: #1B365D;
+  }
+  .brand-sub {
+    font-size: 8.2pt;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: #0E7C7B;
+    font-weight: 600;
+  }
+  .badge {
+    background: #EEF2F7;
+    color: #1B365D;
+    border: 1px solid #CBD5E1;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 7.8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  h1 {
+    font-size: 16pt;
+    color: #1B365D;
+    line-height: 1.25;
+    margin-bottom: 4px;
+  }
+  .doc-subtitle {
+    font-size: 10pt;
+    color: #52606D;
+    margin-bottom: 14px;
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 18px;
+    background: #F8FAFC;
+    border-left: 4px solid #0E7C7B;
+    border-top: 1px solid #E2E8F0;
+    border-right: 1px solid #E2E8F0;
+    border-bottom: 1px solid #E2E8F0;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-size: 9.2pt;
+  }
+  .meta-item strong {
+    color: #1B365D;
+  }
+  h2 {
+    font-size: 11.2pt;
+    color: #1B365D;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-bottom: 1.5px solid #E2E8F0;
+    padding-bottom: 3px;
+    margin: 15px 0 8px 0;
+    page-break-after: avoid;
+  }
+  p {
+    margin-bottom: 7px;
+    text-align: justify;
+  }
+  ul, ol {
+    margin: 4px 0 8px 18px;
+  }
+  li {
+    margin-bottom: 3.5px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px 0;
+    font-size: 9.3pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: #1B365D;
+    color: #ffffff;
+    text-align: left;
+    padding: 6px 9px;
+    font-weight: 600;
+    font-size: 8.8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  td {
+    border: 1px solid #CBD5E1;
+    padding: 6px 9px;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background: #F8FAFC;
+  }
+  .callout {
+    background: #F0FDFA;
+    border: 1px solid #99F6E4;
+    border-left: 4px solid #0E7C7B;
+    padding: 10px 13px;
+    border-radius: 3px;
+    margin: 10px 0;
+    page-break-inside: avoid;
+  }
+  .callout-payment {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #1B365D;
+    padding: 10px 13px;
+    border-radius: 3px;
+    margin: 10px 0;
+    page-break-inside: avoid;
+  }
+  .callout-title {
+    font-weight: 700;
+    color: #1B365D;
+    margin-bottom: 3px;
+  }
+  .price-highlight {
+    font-size: 11.5pt;
+    font-weight: 800;
+    color: #0E7C7B;
+  }
+  .commitments li strong {
+    color: #1B365D;
+  }
+  .signature-block {
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 1px solid #CBD5E1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    page-break-inside: avoid;
+  }
+  .signer-name {
+    font-weight: 700;
+    color: #1B365D;
+    font-size: 10.5pt;
+  }
+  .signer-role {
+    font-size: 8.8pt;
+    color: #52606D;
+  }
+  .contact-list {
+    font-size: 8.6pt;
+    color: #334E68;
+    text-align: right;
+    line-height: 1.45;
+  }
+  .footer-note {
+    margin-top: 12px;
+    font-size: 7.6pt;
+    color: #7B8794;
+    text-align: center;
+    border-top: 1px dashed #CBD5E1;
+    padding-top: 6px;
+  }
+  @media print {
+    body { font-size: 9.8pt; }
+  }
+</style>
+</head>
+<body>
+<div class="page-container">
+
+  <!-- Cabeçalho -->
+  <div class="top-bar">
+    <div>
+      <div class="brand-title">VISUALCAMPO</div>
+      <div class="brand-sub">Serviços de Engenharia Clínica Avançada</div>
+    </div>
+    <div class="badge">Proposta Preliminar • Confidencial</div>
+  </div>
+
+  <h1>Proposta Comercial Preliminar de Manutenção e Reparos</h1>
+  <div class="doc-subtitle">Planejamento técnico, corretivo, preventivo e estético para equipamentos oftalmológicos e de suporte</div>
+
+  <!-- Metadados -->
+  <div class="meta-grid">
+    <div class="meta-item"><strong>Cliente:</strong> Instituto de Olhos de Teresópolis — IOT</div>
+    <div class="meta-item"><strong>A/C:</strong> Sra. Daniela (Responsável Administrativa)</div>
+    <div class="meta-item"><strong>Prestador:</strong> VISUALCAMPO — Engenharia Clínica Avançada</div>
+    <div class="meta-item"><strong>Data de emissão:</strong> 14 de dezembro de 2026</div>
+    <div class="meta-item"><strong>Início previsto:</strong> 04 de janeiro</div>
+    <div class="meta-item"><strong>Caráter:</strong> Preliminar — sujeita à consolidação no local</div>
+  </div>
+
+  <!-- 1. Apresentação -->
+  <h2>1. Apresentação e Propósito</h2>
+  <p>Prezada Daniela e equipe do Instituto de Olhos de Teresópolis,</p>
+  <p>Apresentamos esta proposta preliminar de manutenção, reparos e revitalização para os equipamentos do IOT. Reconhecemos a relevância do trabalho realizado pelo Instituto no cuidado à saúde visual dos pacientes em Teresópolis e, por isso, nossa atuação parte do respeito à rotina clínica, à segurança operacional e à comunicação clara entre as partes.</p>
+  <p>Mais do que uma relação de custos fechados, este documento organiza os critérios técnicos e comerciais que orientarão os trabalhos a partir de <strong>04 de janeiro</strong>, preservando a flexibilidade necessária diante das particularidades de cada máquina.</p>
+
+  <!-- 2. Observação Técnica -->
+  <h2>2. Observação Técnica Inicial (Levantamento Visual)</h2>
+  <p>A partir do registro fotográfico disponibilizado, identificamos um conjunto heterogêneo de equipamentos oftalmológicos e de apoio:</p>
+  <ul>
+    <li><strong>Sistemas ópticos e iluminadores:</strong> microscópios e braços articulados (ex.: conjunto Carl Zeiss / iluminador de fibra ótica).</li>
+    <li><strong>Unidades de comando oftalmológico:</strong> painel Sensing ER-01A (comandos de cadeira, encosto, braço, foco, projetor, carregador e volta a zero).</li>
+    <li><strong>Acionamentos e periféricos:</strong> pedais de comando (FOCO / ZOOM), cabos de interligação e sinalizações luminosas.</li>
+    <li><strong>Equipamentos de exame e iluminação:</strong> lâmpadas de fenda, conjuntos refletores e fontes de luz.</li>
+    <li><strong>Mobiliário técnico e movimentação:</strong> cadeiras oftalmológicas, banquetas, bases móveis, rodízios e colunas de elevação.</li>
+    <li><strong>Infraestrutura elétrica de suporte:</strong> fontes, réguas de alimentação, nobreak/UPS e cabeamento junto a mesas e colunas.</li>
+    <li><strong>Estruturas com demanda estética:</strong> pintura, retoques, acabamento e proteção contra desgaste.</li>
+  </ul>
+  <p>Cada conjunto possui lógica própria de funcionamento, desgaste e acesso. Sob observação técnica criteriosa, o diagnóstico e a intervenção são dimensionados proporcionalmente à complexidade de cada sistema.</p>
+
+  <!-- 3. Escopo -->
+  <h2>3. Escopo Previsto dos Serviços</h2>
+  <p>Os serviços abrangem frentes corretivas, preventivas e estéticas, podendo ser ampliados conforme a demanda identificada no local:</p>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Frente de Atuação</th>
+        <th>Serviços Abrangidos</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Elétrica e Eletrônica</strong></td>
+        <td>Inspeção de cabeamento, conectores, fontes, nobreak e aterramento; diagnóstico e reparo em painéis de comando (ex.: Sensing ER-01A); verificação de pedais, chaves, botões e sinalizações; revisão de circuitos de iluminação e acionamento.</td>
+      </tr>
+      <tr>
+        <td><strong>Mecânica, Elevadores e Cadeiras</strong></td>
+        <td>Manutenção em colunas de elevação e bases móveis; ajustes e reparos em cadeiras oftalmológicas e banquetas (articulações, estofados, travas e rodízios); revisão de braços articulados e sistemas de sustentação.</td>
+      </tr>
+      <tr>
+        <td><strong>Óptica, Telas e Iluminação</strong></td>
+        <td>Reparos em lâmpadas de fenda e conjuntos refletores; manutenção em telas/visores e sistemas de foco/zoom; cuidados estruturais em microscópios e equipamentos de exame.</td>
+      </tr>
+      <tr>
+        <td><strong>Estética e Acabamento</strong></td>
+        <td>Pintura e retoque de estruturas metálicas e plásticas; revitalização de bases, colunas e caixas de comando; limpeza técnica e conservação de superfícies.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 4. Critérios de Valoração (ATUALIZADO CONFORME SOLICITADO) -->
+  <h2>4. Critérios de Valoração e Referência Média</h2>
+  <p>Em razão da diversidade dos equipamentos e da impossibilidade de prever, antes da abertura e do diagnóstico presencial, todas as intervenções necessárias, não é possível estabelecer previsões fechadas de valor total neste momento.</p>
+
+  <div class="callout">
+    <div class="callout-title">Parâmetro de Orientação Administrativa</div>
+    <p style="margin-bottom:0;">• <strong>Critério de variação:</strong> equipamentos com maior dificuldade de acesso, complexidade técnica ou necessidade de reparos mais profundos apresentarão custo superior; equipamentos com maior facilidade e agilidade de execução apresentarão custo inferior.</p>
+  </div>
+
+  <p>O valor final do serviço será consolidado e apresentado oportunamente, à medida que análises e valores forem validados e detalhados em conjunto com a administração do IOT.</p>
+
+  <!-- 5. Cronograma -->
+  <h2>5. Cronograma, Comunicação e Governança</h2>
+  <ul>
+    <li><strong>Início das atividades:</strong> 04 de janeiro.</li>
+    <li><strong>Diagnóstico e priorização:</strong> os trabalhos serão organizados considerando a criticidade para o atendimento clínico, a segurança e a disponibilidade de cada equipamento.</li>
+    <li><strong>Transparência e ajustes:</strong> qualquer necessidade que extrapole o previsto será comunicada previamente à Sra. Daniela, com clareza sobre alternativas, prazos e impactos financeiros.</li>
+    <li><strong>Cuidado com o ambiente:</strong> zelaremos pela organização, higiene e mínima interrupção possível das atividades do Instituto.</li>
+  </ul>
+
+  <!-- 6. Proposta de Valor Inicial -->
+  <h2>6. Proposta de Valor Inicial e Mobilização</h2>
+  <p>Para viabilizar o deslocamento, a preparação de material técnico e o início dos serviços iniciais e execuções diversas a partir de 04 de janeiro, propõe-se:</p>
+
+  <div class="callout-payment">
+    <div class="callout-title">Aporte Inicial de Mobilização e Primeiros Lotes</div>
+    <p style="margin-bottom:4px;">• <strong>Valor a depositar:</strong> <span class="price-highlight">R$ 8.000,00</span> (oito mil reais), correspondente à preparação logística e aos primeiros lotes de atendimento.</p>
+    <p style="margin-bottom:4px;">• <strong>Forma de pagamento:</strong> PIX ou Transferência Bancária.</p>
+    <p style="margin-bottom:0;">• <strong>Favorecido:</strong> Raíces Del Amor — CNPJ: <strong>58.821.379/0001-80</strong> <em>(entidade operacional vinculada à prestação dos serviços VISUALCAMPO)</em>.</p>
+  </div>
+
+  <p>Os serviços executados serão confrontados com este aporte inicial, e o valor final do pacote será apresentado oportunamente conforme evolução do diagnóstico presencial.</p>
+
+  <!-- 7. Considerações Finais -->
+  <h2>7. Considerações Finais e Compromissos</h2>
+  <p>Conduzimos este trabalho com três compromissos essenciais:</p>
+  <ol class="commitments" style="margin-left: 18px; margin-bottom: 8px;">
+    <li><strong>Precisão técnica:</strong> observar cada equipamento em sua integridade física e funcional, sem pressa e sem suposições apressadas.</li>
+    <li><strong>Prudência e humildade:</strong> reconhecer os limites do diagnóstico visual inicial e a necessidade de ajustar o percurso conforme a realidade de cada máquina, cuidando dos pequenos detalhes que sustentam o bom funcionamento do todo.</li>
+    <li><strong>Comunicação respeitosa e construtiva:</strong> ouvir as necessidades do IOT, expor observações sem julgamentos e construir soluções que façam sentido para a equipe e para os pacientes.</li>
+  </ol>
+  <p>Colocamo-nos à disposição para uma reunião remota de alinhamento, a fim de organizar o cronograma a partir de 04 de janeiro.</p>
+
+  <!-- Assinatura e Contato -->
+  <div class="signature-block">
+    <div>
+      <div style="font-size: 9pt; color:#52606D; margin-bottom: 18px;">Atenciosamente,</div>
+      <div class="signer-name">Daniel Corrêa</div>
+      <div class="signer-role">VISUALCAMPO — Serviços de Engenharia Clínica Avançada</div>
+    </div>
+    <div class="contact-list">
+      <div><strong>WhatsApp:</strong> wa.me/5519999648833</div>
+      <div><strong>E-mail:</strong> visualcampo@outlook.com</div>
+      <div><strong>Site:</strong> www.visualcampo.com.br</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    Documento preliminar de orientação técnica e comercial • VISUALCAMPO Engenharia Clínica Avançada • Confidencialidade garantida ao IOT
+  </div>
+
+</div>
+</body>
+</html>
