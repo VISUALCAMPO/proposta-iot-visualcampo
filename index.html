@@ -33,12 +33,26 @@
     padding:28px 0 20px;border-bottom:3px solid var(--navy);position:relative;
   }
   header::after{content:"";position:absolute;left:0;bottom:-3px;width:84px;height:3px;background:var(--gold)}
-/*  header img{height:54px;width:auto;display:block} */
 
-<div class="logo">
-  <img src="visualcampo.jpg" alt="VISUALCAMPO — Treinamento e Serviços">
-</div>
-  
+  /* Logo pequeno e perceptível (recorte das margens brancas do JPG) */
+  .logo{
+    width:128px;
+    height:36px;
+    overflow:hidden;
+    display:inline-flex;
+    align-items:center;
+    justify-content:flex-start;
+    flex:0 0 auto;
+  }
+  .logo img{
+    height:72px;
+    width:auto;
+    max-width:none;
+    display:block;
+    transform:scale(1.12);
+    transform-origin:left center;
+  }
+
   .meta{font-size:.82rem;color:var(--muted);text-align:right;line-height:1.5}
 
   /* Título */
@@ -142,11 +156,13 @@
 <div class="page">
 
   <header>
-    <img src="visualcampo.jpg" alt="VISUALCAMPO — Treinamento e Serviços"
-      onerror="
-        if(!this.dataset.t){this.dataset.t='1';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/main/visualcampo.jpg';}
-        else if(this.dataset.t==='1'){this.dataset.t='2';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/master/visualcampo.jpg';}
-        else if(this.dataset.t==='2'){this.dataset.t='3';this.src='https://visualcampo.github.io/proposta-iot-visualcampo/visualcampo.jpg';}">
+    <div class="logo">
+      <img src="visualcampo.jpg" alt="VISUALCAMPO — Treinamento e Serviços"
+        onerror="
+          if(!this.dataset.t){this.dataset.t='1';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/main/visualcampo.jpg';}
+          else if(this.dataset.t==='1'){this.dataset.t='2';this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/master/visualcampo.jpg';}
+          else if(this.dataset.t==='2'){this.dataset.t='3';this.src='https://visualcampo.github.io/proposta-iot-visualcampo/visualcampo.jpg';}">
+    </div>
     <div class="meta">Proposta preliminar e confidencial<br>14 de dezembro de 2026</div>
   </header>
 
