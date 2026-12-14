@@ -6,7 +6,7 @@
 <title>Proposta Comercial Preliminar — VISUALCAMPO × IOT</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   @page {
     size: A4;
@@ -20,26 +20,29 @@
   body {
     font-family: 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
     color: #1E293B;
-    background: #E2E8F0;
-    line-height: 1.55;
-    font-size: 9.6pt;
+    background: #CBD5E1;
+    line-height: 1.5;
+    font-size: 9.4pt;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
   .sheet {
     width: 210mm;
     min-height: 297mm;
-    margin: 0 auto;
+    margin: 12px auto;
     background: #FFFFFF;
     position: relative;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    box-shadow: 0 14px 38px rgba(0,0,0,0.18);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
 
-  /* ===== HERO / CAPA EXECUTIVA ===== */
+  /* ===== HERO EXECUTIVO ===== */
   .hero {
-    background: linear-gradient(135deg, #071324 0%, #0D213D 60%, #122B4E 100%);
+    background: linear-gradient(135deg, #06101E 0%, #0C203B 58%, #122C50 100%);
     color: #FFFFFF;
-    padding: 24px 28px 22px 28px;
+    padding: 22px 28px 20px 28px;
     position: relative;
     overflow: hidden;
     border-bottom: 4px solid #C89B3C;
@@ -47,12 +50,12 @@
   .hero::after {
     content: "";
     position: absolute;
-    right: -60px;
-    top: -60px;
-    width: 240px;
-    height: 240px;
+    right: -70px;
+    top: -70px;
+    width: 260px;
+    height: 260px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(200,155,60,0.18) 0%, rgba(200,155,60,0) 70%);
+    background: radial-gradient(circle, rgba(200,155,60,0.20) 0%, rgba(200,155,60,0) 70%);
     pointer-events: none;
   }
   .hero-top {
@@ -61,91 +64,77 @@
     align-items: center;
     border-bottom: 1px solid rgba(255,255,255,0.14);
     padding-bottom: 14px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     gap: 16px;
+    position: relative;
+    z-index: 2;
   }
 
-  /* Placa do Logo VISUALCAMPO */
+  /* Placa exclusiva com a LOGO ORIGINAL visualcampo.jpg */
   .logo-plate {
     background: #FFFFFF;
-    padding: 8px 16px;
+    padding: 3px 12px;
     border-radius: 4px;
     border-left: 4px solid #C89B3C;
     display: inline-flex;
     align-items: center;
-    gap: 14px;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+    justify-content: center;
+    height: 54px;
+    min-width: 190px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.32);
   }
   .logo-img {
-    max-height: 46px;
+    height: 72px;
     width: auto;
+    max-width: 230px;
+    object-fit: contain;
     display: block;
-  }
-  .logo-fallback {
-    display: none;
-    align-items: center;
-    gap: 10px;
-  }
-  .logo-divider {
-    width: 1px;
-    height: 34px;
-    background: #CBD5E1;
-  }
-  .logo-tagline {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.2;
-  }
-  .logo-tagline-main {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 8.2pt;
-    font-weight: 800;
-    color: #0D213D;
-    letter-spacing: 0.9px;
-    text-transform: uppercase;
-  }
-  .logo-tagline-sub {
-    font-size: 7.2pt;
-    font-weight: 700;
-    color: #9A7220;
-    letter-spacing: 1.1px;
-    text-transform: uppercase;
+    mix-blend-mode: multiply;
+    transform: scale(1.12);
+    transform-origin: center;
   }
 
   .doc-tag {
-    font-size: 7.4pt;
+    font-size: 7.3pt;
     text-transform: uppercase;
-    letter-spacing: 1.4px;
+    letter-spacing: 1.5px;
     font-weight: 700;
     color: #E2E8F0;
     background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(200,155,60,0.45);
-    padding: 5px 12px;
+    border: 1px solid rgba(200,155,60,0.50);
+    padding: 6px 13px;
     border-radius: 2px;
     white-space: nowrap;
   }
   .hero-kicker {
-    font-size: 7.8pt;
+    font-size: 7.6pt;
     text-transform: uppercase;
-    letter-spacing: 2.4px;
+    letter-spacing: 2.5px;
     color: #C89B3C;
     font-weight: 700;
-    margin-bottom: 6px;
+    margin-bottom: 5px;
+    position: relative;
+    z-index: 2;
   }
   .hero h1 {
     font-family: 'Montserrat', sans-serif;
-    font-size: 20pt;
+    font-size: 19.5pt;
     font-weight: 800;
     line-height: 1.18;
     color: #FFFFFF;
     max-width: 92%;
-    margin-bottom: 8px;
+    margin-bottom: 7px;
+    position: relative;
+    z-index: 2;
   }
   .hero-subtitle {
-    font-size: 9.6pt;
+    font-size: 9.4pt;
     color: #CBD5E1;
     font-weight: 400;
-    max-width: 88%;
+    max-width: 90%;
+    position: relative;
+    z-index: 2;
   }
 
   /* ===== METADADOS ===== */
@@ -154,16 +143,16 @@
     grid-template-columns: repeat(3, 1fr);
     background: #F8FAFC;
     border-bottom: 1px solid #CBD5E1;
-    padding: 12px 28px;
-    gap: 10px 16px;
+    padding: 11px 28px;
+    gap: 9px 16px;
   }
   .meta-cell {
-    font-size: 8.4pt;
-    line-height: 1.35;
+    font-size: 8.3pt;
+    line-height: 1.32;
   }
   .meta-label {
     display: block;
-    font-size: 6.8pt;
+    font-size: 6.6pt;
     text-transform: uppercase;
     letter-spacing: 1.2px;
     color: #64748B;
@@ -175,13 +164,13 @@
     font-weight: 600;
   }
 
-  /* ===== KPI BAR ===== */
+  /* ===== BARRA DE INDICADORES ===== */
   .kpi-bar {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    background: #0D213D;
+    background: #0C203B;
     color: #FFFFFF;
-    padding: 12px 28px;
+    padding: 11px 28px;
     gap: 12px;
     border-bottom: 2px solid #C89B3C;
   }
@@ -190,7 +179,7 @@
     padding-left: 10px;
   }
   .kpi-title {
-    font-size: 6.6pt;
+    font-size: 6.5pt;
     text-transform: uppercase;
     letter-spacing: 1.2px;
     color: #94A3B8;
@@ -199,7 +188,7 @@
   }
   .kpi-val {
     font-family: 'Montserrat', sans-serif;
-    font-size: 10.5pt;
+    font-size: 10.2pt;
     font-weight: 700;
     color: #FFFFFF;
   }
@@ -209,45 +198,46 @@
 
   /* ===== CORPO ===== */
   .content {
-    padding: 20px 28px 26px 28px;
+    padding: 18px 28px 22px 28px;
+    flex: 1;
   }
   .section {
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     page-break-inside: avoid;
   }
   .section-header {
     display: flex;
     align-items: center;
     gap: 9px;
-    margin-bottom: 8px;
+    margin-bottom: 7px;
     border-bottom: 1.5px solid #E2E8F0;
-    padding-bottom: 4px;
+    padding-bottom: 3px;
   }
   .section-num {
-    background: #0D213D;
+    background: #0C203B;
     color: #C89B3C;
     font-family: 'Montserrat', sans-serif;
     font-weight: 800;
-    font-size: 8.2pt;
+    font-size: 8pt;
     padding: 2px 7px;
     border-radius: 2px;
     letter-spacing: 0.5px;
   }
   .section-title {
     font-family: 'Montserrat', sans-serif;
-    font-size: 10.4pt;
+    font-size: 10.1pt;
     font-weight: 700;
-    color: #0D213D;
+    color: #0C203B;
     text-transform: uppercase;
     letter-spacing: 0.7px;
   }
   p {
-    margin-bottom: 6px;
+    margin-bottom: 5px;
     text-align: justify;
     color: #334155;
   }
   .lead {
-    font-size: 9.8pt;
+    font-size: 9.6pt;
     color: #0F172A;
   }
 
@@ -260,49 +250,49 @@
   }
   .asset-card {
     background: #F8FAFC;
-    border-left: 3px solid #0D213D;
-    padding: 6px 10px;
-    font-size: 8.6pt;
-    line-height: 1.4;
+    border-left: 3px solid #0C203B;
+    padding: 5.5px 10px;
+    font-size: 8.5pt;
+    line-height: 1.38;
     color: #334155;
     page-break-inside: avoid;
   }
   .asset-card strong {
-    color: #0D213D;
+    color: #0C203B;
     display: block;
-    font-size: 8.4pt;
+    font-size: 8.2pt;
     margin-bottom: 1px;
   }
 
-  /* ===== TABELA ===== */
+  /* ===== TABELA CORPORATIVA ===== */
   table {
     width: 100%;
     border-collapse: collapse;
     margin: 6px 0 8px 0;
-    font-size: 8.7pt;
+    font-size: 8.6pt;
     page-break-inside: avoid;
   }
   th {
-    background: #0D213D;
+    background: #0C203B;
     color: #FFFFFF;
     text-align: left;
-    padding: 7px 10px;
+    padding: 6.5px 10px;
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
-    font-size: 7.8pt;
+    font-size: 7.7pt;
     text-transform: uppercase;
     letter-spacing: 0.8px;
     border-bottom: 2px solid #C89B3C;
   }
   td {
     border: 1px solid #CBD5E1;
-    padding: 7px 10px;
+    padding: 6.5px 10px;
     vertical-align: top;
     color: #334155;
   }
   td:first-child {
     background: #F1F5F9;
-    color: #0D213D;
+    color: #0C203B;
     font-weight: 700;
     width: 27%;
   }
@@ -315,26 +305,26 @@
     background: #F8FAFC;
     border: 1px solid #CBD5E1;
     border-left: 4px solid #C89B3C;
-    padding: 10px 14px;
-    margin: 8px 0;
+    padding: 9px 13px;
+    margin: 7px 0;
     page-break-inside: avoid;
   }
   .callout-navy {
     background: #F1F5F9;
     border: 1px solid #CBD5E1;
-    border-left: 4px solid #0D213D;
-    padding: 10px 14px;
-    margin: 8px 0;
+    border-left: 4px solid #0C203B;
+    padding: 9px 13px;
+    margin: 7px 0;
     page-break-inside: avoid;
   }
   .callout-title {
     font-family: 'Montserrat', sans-serif;
-    font-size: 8.6pt;
+    font-size: 8.4pt;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    color: #0D213D;
-    margin-bottom: 4px;
+    color: #0C203B;
+    margin-bottom: 3px;
   }
   .gold-text {
     color: #9A7220;
@@ -345,18 +335,18 @@
   .gov-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 8px 12px;
+    gap: 7px 12px;
     margin-top: 6px;
   }
   .gov-box {
     background: #F8FAFC;
-    border-top: 2px solid #0D213D;
-    padding: 7px 10px;
-    font-size: 8.5pt;
+    border-top: 2px solid #0C203B;
+    padding: 6.5px 10px;
+    font-size: 8.4pt;
     page-break-inside: avoid;
   }
   .gov-box strong {
-    color: #0D213D;
+    color: #0C203B;
     display: block;
     margin-bottom: 2px;
   }
@@ -366,40 +356,40 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-    margin: 8px 0;
+    margin: 7px 0;
     page-break-inside: avoid;
   }
   .pillar {
-    background: #0D213D;
+    background: #0C203B;
     color: #E2E8F0;
-    padding: 10px 12px;
+    padding: 9px 11px;
     border-top: 3px solid #C89B3C;
   }
   .pillar-num {
     font-family: 'Montserrat', sans-serif;
-    font-size: 7.2pt;
+    font-size: 7pt;
     font-weight: 800;
     color: #C89B3C;
     letter-spacing: 1.2px;
-    margin-bottom: 3px;
+    margin-bottom: 2px;
   }
   .pillar-title {
     font-family: 'Montserrat', sans-serif;
-    font-size: 8.8pt;
+    font-size: 8.5pt;
     font-weight: 700;
     color: #FFFFFF;
-    margin-bottom: 4px;
+    margin-bottom: 3px;
   }
   .pillar-text {
-    font-size: 8.1pt;
-    line-height: 1.4;
+    font-size: 7.9pt;
+    line-height: 1.38;
     color: #CBD5E1;
   }
 
-  /* ===== ASSINATURA E RODAPÉ ===== */
+  /* ===== ASSINATURA E LINKS CLICÁVEIS ===== */
   .closing-box {
-    margin-top: 14px;
-    padding: 14px 16px;
+    margin-top: 12px;
+    padding: 12px 15px;
     background: #F8FAFC;
     border: 1px solid #CBD5E1;
     border-top: 3px solid #C89B3C;
@@ -410,54 +400,55 @@
   }
   .signer-name {
     font-family: 'Montserrat', sans-serif;
-    font-size: 10.5pt;
+    font-size: 10.2pt;
     font-weight: 800;
-    color: #0D213D;
+    color: #0C203B;
   }
   .signer-role {
-    font-size: 8.2pt;
+    font-size: 8pt;
     color: #64748B;
     margin-top: 1px;
   }
   .contact-list {
     text-align: right;
-    font-size: 8.2pt;
-    line-height: 1.55;
+    font-size: 8.1pt;
+    line-height: 1.52;
     color: #334155;
   }
   .contact-list strong {
-    color: #0D213D;
+    color: #0C203B;
   }
   .contact-list a {
-    color: #0D213D;
+    color: #0C203B;
     text-decoration: none;
     border-bottom: 1px dotted #C89B3C;
     font-weight: 600;
-    transition: color 0.2s ease, border-color 0.2s ease;
   }
   .contact-list a:hover {
     color: #9A7220;
     border-bottom: 1px solid #9A7220;
   }
-  .footer {
-    margin-top: 12px;
-    padding-top: 8px;
+
+  /* ===== RODAPÉ ===== */
+  .doc-footer {
+    padding: 9px 28px 12px 28px;
     border-top: 1px solid #E2E8F0;
     display: flex;
     justify-content: space-between;
-    font-size: 7pt;
+    font-size: 6.9pt;
     color: #94A3B8;
     text-transform: uppercase;
-    letter-spacing: 0.8px;
+    letter-spacing: 0.9px;
+    background: #FFFFFF;
   }
 
   @media print {
     body { background: #FFFFFF; }
-    .sheet { box-shadow: none; width: 100%; margin: 0; }
-    .hero { padding: 20px 22px 18px 22px; }
-    .meta-strip, .kpi-bar, .content {
-      padding-left: 22px;
-      padding-right: 22px;
+    .sheet {
+      box-shadow: none;
+      width: 100%;
+      min-height: 297mm;
+      margin: 0;
     }
   }
 </style>
@@ -465,62 +456,30 @@
 <body>
 <div class="sheet">
 
-  <!-- ===== HERO EXECUTIVO COM LOGO OFICIAL VISUALCAMPO ===== -->
+  <!-- ===== HERO EXECUTIVO ===== -->
   <header class="hero">
     <div class="hero-top">
+
+      <!-- APENAS A LOGO ORIGINAL VISUALCAMPO.JPG -->
       <div class="logo-plate">
-        <!-- Carrega a imagem oficial salva como logo-visualcampo.png na mesma pasta -->
         <img
-          src="logo-visualcampo.png"
-          alt="VISUALCAMPO — Serviços de Engenharia Clínica Avançada"
+          id="brand-logo"
+          src="visualcampo.jpg"
+          alt="VISUALCAMPO"
           class="logo-img"
-          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='inline-flex';"
+          onerror="
+            if(!this.dataset.tried){
+              this.dataset.tried='1';
+              this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/main/visualcampo.jpg';
+            } else if(this.dataset.tried==='1'){
+              this.dataset.tried='2';
+              this.src='https://raw.githubusercontent.com/VISUALCAMPO/proposta-iot-visualcampo/master/visualcampo.jpg';
+            } else if(this.dataset.tried==='2'){
+              this.dataset.tried='3';
+              this.src='https://visualcampo.github.io/proposta-iot-visualcampo/visualcampo.jpg';
+            }
+          "
         >
-
-        <!-- Fallback vetorial fiel ao logo enviado, caso a imagem ainda não esteja na pasta -->
-        <div id="logo-fallback" class="logo-fallback">
-          <svg width="52" height="36" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="wingLeft" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#4B5563"/>
-                <stop offset="55%" stop-color="#1F2937"/>
-                <stop offset="100%" stop-color="#0F172A"/>
-              </linearGradient>
-              <linearGradient id="wingRight" x1="100%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stop-color="#374151"/>
-                <stop offset="60%" stop-color="#111827"/>
-                <stop offset="100%" stop-color="#030712"/>
-              </linearGradient>
-              <linearGradient id="innerSilver" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#F8FAFC"/>
-                <stop offset="50%" stop-color="#CBD5E1"/>
-                <stop offset="100%" stop-color="#94A3B8"/>
-              </linearGradient>
-            </defs>
-            <!-- Asa externa esquerda -->
-            <polygon points="2,2 34,42 29,22" fill="url(#wingLeft)"/>
-            <!-- Asa externa direita -->
-            <polygon points="62,2 30,42 35,22" fill="url(#wingRight)"/>
-            <!-- Faceta interna metálica esquerda -->
-            <polygon points="2,2 29,22 30,42 24,27" fill="url(#innerSilver)"/>
-            <!-- Faceta interna metálica direita -->
-            <polygon points="62,2 35,22 30,42 36,27" fill="url(#innerSilver)"/>
-            <!-- Núcleo central -->
-            <polygon points="29,22 35,22 30,42" fill="#64748B"/>
-          </svg>
-          <div class="logo-divider"></div>
-          <div class="logo-tagline">
-            <span class="logo-tagline-main">VISUALCAMPO</span>
-            <span class="logo-tagline-sub">SERVIÇOS DE ENGENHARIA CLÍNICA AVANÇADA</span>
-          </div>
-        </div>
-
-        <!-- Caso a imagem seja carregada, mantém a indicação textual ao lado -->
-        <div class="logo-divider"></div>
-        <div class="logo-tagline">
-          <span class="logo-tagline-main">VISUALCAMPO</span>
-          <span class="logo-tagline-sub">SERVIÇOS DE ENGENHARIA CLÍNICA AVANÇADA</span>
-        </div>
       </div>
 
       <div class="doc-tag">Proposta Preliminar • Confidencial</div>
@@ -559,7 +518,7 @@
     </div>
   </section>
 
-  <!-- ===== BARRA DE INDICADORES ===== -->
+  <!-- ===== KPI BAR ===== -->
   <section class="kpi-bar">
     <div class="kpi-item">
       <div class="kpi-title">Início das Atividades</div>
@@ -582,7 +541,7 @@
   <!-- ===== CORPO ===== -->
   <main class="content">
 
-    <!-- 01. APRESENTAÇÃO (SEM A FRASE REMOVIDA) -->
+    <!-- 01. APRESENTAÇÃO -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">01</span>
@@ -671,7 +630,7 @@
       </table>
     </section>
 
-    <!-- 04. CRITÉRIOS DE VALORAÇÃO (EXATAMENTE COMO SOLICITADO) -->
+    <!-- 04. CRITÉRIOS DE VALORAÇÃO (TEXTO EXATO SOLICITADO) -->
     <section class="section">
       <div class="section-header">
         <span class="section-num">04</span>
@@ -763,7 +722,7 @@
     <!-- ASSINATURA E LINKS CLICÁVEIS NA MESMA PÁGINA -->
     <div class="closing-box">
       <div>
-        <div style="font-size: 8pt; color: #64748B; margin-bottom: 16px;">Atenciosamente,</div>
+        <div style="font-size: 8pt; color: #64748B; margin-bottom: 14px;">Atenciosamente,</div>
         <div class="signer-name">Daniel Corrêa</div>
         <div class="signer-role">VISUALCAMPO — Serviços de Engenharia Clínica Avançada</div>
       </div>
@@ -774,12 +733,14 @@
       </div>
     </div>
 
-    <div class="footer">
-      <span>Documento preliminar de orientação técnica e comercial</span>
-      <span>VISUALCAMPO • Confidencialidade garantida ao IOT</span>
-    </div>
-
   </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="doc-footer">
+    <span>Documento preliminar de orientação técnica e comercial</span>
+    <span>VISUALCAMPO • Confidencialidade garantida ao IOT</span>
+  </footer>
+
 </div>
 </body>
 </html>
